@@ -68,13 +68,13 @@ Table 3 of the paper reports general and retrieval evaluation for a **1.5B-A0.6B
   </thead>
   <tbody>
     <tr>
-      <td rowspan="1">8K</td><td rowspan="1">/</td><td>Base Model</td><td>53.9</td><td>22.5</td><td>33.9</td><td>45.8</td><td>—</td><td>—</td><td>—</td><td>—</td>
+      <td rowspan="1">8K</td><td rowspan="1">/</td><td>Base Model</td><td>53.8</td><td>22.5</td><td>33.9</td><td>45.8</td><td>—</td><td>—</td><td>—</td><td>—</td>
     </tr>
     <tr>
-      <td rowspan="2">32K</td><td rowspan="2">10B</td><td>SpectralShift</td><td>53.1</td><td>21.5</td><td><strong>34.2</strong></td><td><strong>57.1</strong></td><td><strong>52.9</strong></td><td><strong>45.8</strong></td><td>—</td><td>—</td>
+      <td rowspan="2">32K</td><td rowspan="2">10B</td><td>SpectralShift</td><td>53.1</td><td>25.1</td><td><strong>34.2</strong></td><td><strong>57.1</strong></td><td><strong>52.9</strong></td><td><strong>45.8</strong></td><td>—</td><td>—</td>
     </tr>
     <tr>
-      <td>Baseline</td><td><strong>54.3</strong></td><td><strong>22.3</strong></td><td>33.8</td><td>55.5</td><td>49.7</td><td>40.6</td><td>—</td><td>—</td>
+      <td>Baseline</td><td><strong>54.3</strong></td><td><strong>25.9</strong></td><td>33.8</td><td>55.5</td><td>49.7</td><td>40.6</td><td>—</td><td>—</td>
     </tr>
     <tr>
       <td rowspan="4">64K</td><td rowspan="2">10B + 10B</td><td>SpectralShift</td><td><strong>55.6</strong></td><td><ins>24.1</ins></td><td><strong>33.0</strong></td><td><ins>64.0</ins></td><td><ins>59.7</ins></td><td><ins>52.7</ins></td><td><ins>45.4</ins></td><td>—</td>
@@ -98,7 +98,7 @@ Table 3 of the paper reports general and retrieval evaluation for a **1.5B-A0.6B
       <td rowspan="2">20B</td><td>SpectralShift</td><td><ins>54.0</ins></td><td><strong>22.3</strong></td><td>31.7</td><td><ins>62.2</ins></td><td><ins>56.3</ins></td><td><ins>49.8</ins></td><td><ins>42.9</ins></td><td><ins>42.2</ins></td>
     </tr>
     <tr>
-      <td>Baseline</td><td>52.9</td><td>15.6</td><td><ins>33.1</ins></td><td>58.1</td><td>52.2</td><td>46.1</td><td>42.0</td><td>41.9</td>
+      <td>Baseline</td><td>52.9</td><td>15.6</td><td><ins>33.1</ins></td><td>58.1</td><td>52.2</td><td>46.1</td><td>41.6</td><td>41.9</td>
     </tr>
   </tbody>
 </table>
